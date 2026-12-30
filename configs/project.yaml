@@ -1,0 +1,29 @@
+﻿project:
+  name: driftdoc
+  description: Tool-grounded agentic tabular ML degradation diagnosis and recovery
+  version: 0.1.0
+
+paths:
+  dataset_root: ../data/delivery-eta-restored/delivery-eta
+  model_dir: models
+  report_dir: reports
+  experiment_dir: experiments
+
+dataset:
+  name: delivery-eta
+  task_type: regression
+  evaluation_metric: rmse
+
+experiment:
+  event_date: "2023-11-23"
+  timezone: UTC
+  group_aware_boundary: "2023-11-16T15:29:35+00:00"
+
+baseline:
+  model_file: baseline_hist_gradient_boosting_group_aware.joblib
+
+monitoring:
+  reference_split: train
+  validation_split: val
+  post_event_split: test
+

@@ -1,0 +1,2 @@
+evaluation_days,improved_days,worsened_days,unchanged_days,percentage_days_improved,weighted_original_rmse,weighted_adjusted_rmse,weighted_rmse_improvement,mean_daily_adjusted_bias,minimum_rolling_adjusted_bias,maximum_rolling_adjusted_bias
+39,37,2,0,94.87179487179486,0.5812749750795956,0.5586758142036891,0.02259916087590652,-0.005571136056503329,-0.06905953641134335,0.059428107332370105

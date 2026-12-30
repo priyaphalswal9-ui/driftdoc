@@ -1,0 +1,6 @@
+scenario,days,fault_days,alert_days,affected_cells,affected_rows,tp,fp,fn,tn,precision,recall,specificity,f1
+clean_control,7,0,3,0,0,0,3,0,4,0.0,0.0,0.5714285714285714,0.0
+missingness,7,7,7,293170,36880,7,0,0,0,1.0,1.0,0.0,1.0
+numeric_shift,7,7,7,109749,36880,7,0,0,0,1.0,1.0,0.0,1.0
+categorical_shift,7,7,3,3284,3284,3,0,4,0,1.0,0.42857142857142855,0.0,0.6
+combined_fault,7,7,7,80054,35399,7,0,0,0,1.0,1.0,0.0,1.0

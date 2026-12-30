@@ -1,0 +1,11 @@
+evaluation_period,component,days_evaluated,degraded_days,TP,FP,FN,TN,precision,recall,specificity,f1
+full_period,missingness_only,53,37,0,0,37,16,0.0,0.0,1.0,0.0
+full_period,low_coverage_only,53,37,37,9,0,7,0.8043478260869565,1.0,0.4375,0.891566265060241
+full_period,feature_114_only,53,37,37,9,0,7,0.8043478260869565,1.0,0.4375,0.891566265060241
+full_period,prediction_shift_only,53,37,37,11,0,5,0.7708333333333334,1.0,0.3125,0.8705882352941177
+full_period,combined_alert,53,37,37,11,0,5,0.7708333333333334,1.0,0.3125,0.8705882352941177
+post_event_only,missingness_only,46,37,0,0,37,9,0.0,0.0,1.0,0.0
+post_event_only,low_coverage_only,46,37,37,9,0,0,0.8043478260869565,1.0,0.0,0.891566265060241
+post_event_only,feature_114_only,46,37,37,9,0,0,0.8043478260869565,1.0,0.0,0.891566265060241
+post_event_only,prediction_shift_only,46,37,37,9,0,0,0.8043478260869565,1.0,0.0,0.891566265060241
+post_event_only,combined_alert,46,37,37,9,0,0,0.8043478260869565,1.0,0.0,0.891566265060241
